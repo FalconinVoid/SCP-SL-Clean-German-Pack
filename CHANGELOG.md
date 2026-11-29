@@ -1,17 +1,25 @@
 # 0.1.0.0
+### Commit 0.1.0.0-5
+- CHANGELOG.md für Commit 0.1.0.0-4 ausgefüllt.
+- CHANGELOG.md Typos gefixt.
+- AttachmentNames.txt übersetzt.
+
+### Commit 0.1.0.0-4
+- AttachmentEditors.txt vollständig übersetzt.
+
 ### Commit 0.1.0.0-3
-- AttachmentDescriptiveDownsides.txt übersetzt
+- AttachmentDescriptiveDownsides.txt übersetzt.
 - CHANGELOG für Commit [0.1.0.0-3](https://github.com/FalconinVoid/SCP-SL-Clean-German-Pack/commit/ae88ed68914a56dec33011fe1dea17f43f9ac0e5) gefixt.
-- AttachmentEditors.txt teilweise übersetzt
+- AttachmentEditors.txt teilweise übersetzt.
 
 
 ### Commit 0.1.0.0-2
-- AttachmentDescriptiveAdvantages.txt übersetzt
+- AttachmentDescriptiveAdvantages.txt übersetzt.
 
 ### Commit 0.1.0.0-1
-- Repo erstellt
-- Badges.txt aus dem alten Projekt übernommen
-- manifest.json aus dem alten Projekt übernommen
-- CHANGELOG.md erstellt und gefüllt
-- COPYRIGHT-NOTICE hinzugefügt
-- ActionCategory.txt hinzugefügt
+- Repo erstellt.
+- Badges.txt aus dem alten Projekt übernommen.
+- manifest.json aus dem alten Projekt übernommen.
+- CHANGELOG.md erstellt und gefüllt.
+- COPYRIGHT-NOTICE hinzugefügt.
+- ActionCategory.txt hinzugefügt.
