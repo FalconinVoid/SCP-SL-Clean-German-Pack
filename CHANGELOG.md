@@ -1,4 +1,7 @@
 # 0.1.0.0
+### Commit 0.1.0.0-7
+- AttachmentNames.txt vollständig, aber ungeprüft, übersetzt.
+
 ### Commit 0.1.0.0-6
 - CHANGELOG.md gefixt.
 - AttachmentNames.txt teilweise übersetzt.

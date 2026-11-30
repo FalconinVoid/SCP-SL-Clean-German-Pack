@@ -1,46 +1,46 @@
-Blank~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c」</color>  |<color=#FF6666> <size=40></size> 「\uf05b \uf0e7」</color></size>
-Kimme & Korn~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c」</color>  |<color=#FF6666> <size=40></size> 「\uf0eb \uf05b」</color></size>
-Reflexvisier~<size=50><color=#55FF55> <size=55>+</size> 「\uf0eb」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
-Holo-Visier~<size=50><color=#55FF55> <size=55>+</size> 「\uf0eb」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
-Nachtsichtvisier~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b \uf070」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
-Kimme, Korn & Munitionszähler~<size=50><color=#55FF55> <size=55>+</size> 「\uf0eb」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
-Zielfernrohr~<size=50><color=#55FF55>「+」Präzision</color>  |<color=#FF6666>「」Mobilität</color></size>
-Standard Schulterstütze~<size=50><color=#CCCCCC>「=」Stabilität</color>  |<color=#CCCCCC>「=」Mobilität</color></size>
-Ausgeklappte Schulterstütze~<size=50><color=#55FF55>「+」Stabilität</color>  |<color=#FF6666>「」Mobilität</color></size>
-Eingeklappte Schulterstütze~<size=50><color=#55FF55>「+」Mobilität</color>  |<color=#FF6666>「」Stabilität</color></size>
-Leichte Schulterstütze~<size=50><color=#55FF55>「+」Mobilität</color>  |<color=#FF6666>「」Stabilität</color></size>
-Schwere Schulterstütze~<size=50><color=#55FF55>「+」Präzision</color>  |<color=#FF6666>「」Mobilität</color></size>
-Rückstoßdämpfende Schulterstütze~<size=50><color=#55FF55>「+」Stabilität</color>  |<color=#FF6666>「」Mobilität</color></size>
-Frontgriff~<size=50><color=#55FF55>「+」Stabilität</color>  |<color=#FF6666>「」Mobilität</color></size>
-Laserzusatz~<size=50><color=#55FF55>「+」Stabilität</color>  |<color=#FF6666>「」Mobilität</color></size>
-Taschenlampenzusatz~<size=50><color=#55FF55>「+」Aufklärung</color>  |<color=#FF6666>「」Mobilität</color></size>
-Munitionszähler~<size=50><color=#55FF55>「+」Information</color>  |<color=#FF6666>「」Mobilität</color></size>
-Standartlauf~<size=50><color=#55FF55>「+」Mobilität</color>  |<color=#FF6666>「」Präzision</color></size>
-Verlängerter Lauf~<size=50><color=#55FF55>「+」Feuerkraft</color>  |<color=#FF6666>「」Mobilität</color></size>
-Schalldämpfer~<size=50><color=#55FF55>「+」Tarnung</color>  |<color=#FF6666>「」Mobilität</color></size>
-Mündungsfeuerdämpfer~<size=50><color=#55FF55>「+」Tarnung</color>  |<color=#FF6666>「」Mobilität</color></size>
-Kompensator~<size=50><color=#55FF55>「+」Stabilität</color>  |<color=#FF6666>「」Tarnung</color></size>
-Rückstoßverstärker~<size=50><color=#55FF55>「+」Feuerkraft</color>  |<color=#FF6666>「」Stabilität</color></size>
-FMJ Magazin~<size=50><color=#CCCCCC>「=」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-AP Magazin~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-JHP Magazin~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#FF6666>「」Rüstung</color></size>
-Erweitertes FMJ Magazin~<size=50><color=#CCCCCC>「=」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-Erweitertes AP Magazin~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-Erweitertes JHP Magazin~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#FF6666>「」Rüstung</color></size>
-FMJ Trommel~<size=50><color=#CCCCCC>「=」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-AP Trommel~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-JHP Trommel~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#FF6666>「」Rüstung</color></size>
-Kleines FMJ Magazin~<size=50><color=#CCCCCC>「=」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-Kleines AP Magazin~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#CCCCCC>「=」Rüstung</color></size>
-Kleines JHP Magazin~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#FF6666>「」Rüstung</color></size>
-5Schuss Trommel~<size=50><color=#55FF55>「+」Schaden</color>  |<color=#FF6666>「」Kapazität</color></size>
-6Schuss Trommel~<size=50><color=#55FF55>「+」Kapazität</color>  |<color=#FF6666>「」Schaden</color></size>
-7Schuss Trommel~<size=50><color=#55FF55>「+」Kapazität</color>  |<color=#FF6666>「」Präzision</color></size>
-Karabinerlauf~<size=50><color=#55FF55>「+」Mobilität</color>  |<color=#FF6666>「」Präzision</color></size>
-Gewehrlauf~<size=50><color=#55FF55>「+」Präzision</color>  |<color=#FF6666>「」Mobilität</color></size>
-Verkürzter Lauf~<size=50><color=#55FF55>「+」Präzision</color>  |<color=#FF6666>「」Schaden</color></size>
-Choke~<size=50><color=#55FF55>「+」Präzision</color>  |<color=#FF6666>「」Mobilität</color></size>
-Verlängerter Lauf~<size=50><color=#55FF55>「+」Rüstung</color>  |<color=#FF6666>「」Mobilität</color></size>
-Abmontierte Schulterstütze~<size=50><color=#55FF55>「+」Mobilität</color>  |<color=#CCCCCC>「=」Präzision</color></size>
-EinzelschussSystem~<size=50><color=#55FF55>「+」Präzision</color>  |<color=#FF6666>「」Feuerrate</color></size>
-DoppelschussSystem~<size=50><color=#55FF55>「+」Feuerrate</color>  |<color=#FF6666>「」Präzision</color></size>
+Blank~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+Kimme & Korn~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+Reflexvisier~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Holo-Visier~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Nachtsichtvisier~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b \uf070」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Kimme, Korn & Munitionszähler~<size=50><color=#55FF55> <size=55>+</size> 「\uf0eb」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Zielfernrohr~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Standard Schulterstütze~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+Ausgeklappte Schulterstütze~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b」</color>  |<color=#FF6666> <size=40></size> 「\uf0e7」</color></size>
+Eingeklappte Schulterstütze~<size=50><color=#55FF55> <size=55>+</size> 「\uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+Leichte Schulterstütze~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c \uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+Schwere Schulterstütze~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Rückstoßdämpfende Schulterstütze~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Frontgriff~<size=50><color=#55FF55> <size=55>+</size> 「\uf13d」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Laserzusatz~<size=50><color=#55FF55> <size=55>+</size> 「\uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0eb」</color></size>
+Taschenlampenzusatz~<size=50><color=#55FF55> <size=55>+</size> 「\uf0eb」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0eb」</color></size>
+Munitionszähler~<size=50><color=#55FF55> <size=55>+</size> 「\uf0eb」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Standartlauf~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c」</color>  |<color=#FF6666> <size=40></size> 「\uf05b \uf0e7」</color></size>
+Verlängerter Lauf~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b \uf54c」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Schalldämpfer~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b \uf070」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Mündungsfeuerdämpfer~<size=50><color=#55FF55> <size=55>+</size> 「\uf070」</color>  |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Kompensator~<size=50><color=#55FF55> <size=55>+</size> 「\uf13d」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0eb」</color></size>
+Rückstoßverstärker~<size=50><color=#55FF55> <size=55>+</size> 「\uf54c」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf05b \uf13d」</color></size>
+FMJ Magazin~<size=50><color=#9999ff>「\uf505」</color></size>
+AP Magazin~<size=50><color=#5555ff>「\uf3ed」</color></size>
+JHP Magazin~<size=50><color=#ffb555>「\uf007」</color></size>
+Erweitertes FMJ Magazin~<size=50><color=#9999ff>「\uf505」</color> |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Erweitertes AP Magazin~<size=50><color=#5555ff>「\uf3ed」</color> |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Erweitertes JHP Magazin~<size=50><color=#ffb555>「\uf007」</color> |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+FMJ Trommel~<size=50><color=#9999ff>「\uf505」</color> |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+AP Trommel~<size=50><color=#5555ff>「\uf3ed」</color> |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+JHP Trommel~<size=50><color=#ffb555>「\uf007」</color> |<color=#FF6666> <size=40></size> 「\uf70c」</color></size>
+Kleines FMJ Magazin~<size=50><color=#9999ff>「\uf505」</color> |<color=#55FF55> <size=55>+</size> 「\uf70c」</color></size>
+Kleines AP Magazin~<size=50><color=#5555ff>「\uf3ed」</color> |<color=#55FF55> <size=55>+</size> 「\uf70c」</color></size>
+Kleines JHP Magazin~<size=50><color=#ffb555>「\uf007」</color> |<color=#55FF55> <size=55>+</size> 「\uf70c」</color></size>
+5Schuss Trommel~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b \uf54c」</color>  |<color=#FF6666> <size=40></size> 「\uf0e7」</color></size>
+6Schuss Trommel~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b \uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf54c」</color></size>
+7Schuss Trommel~<size=50><color=#55FF55> <size=55>+</size> 「\uf13d \uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+Karabinerlauf~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c \uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+Gewehrlauf~<size=50><color=#55FF55> <size=55>+</size> 「\uf05b」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Verkürzter Lauf~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c \uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf54c」</color></size>
+Choke~<size=50><color=#55FF55> <size=55>+</size> 「\uf13d」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Verlängerter Lauf~<size=50><color=#55FF55> <size=55>+</size> 「\uf54c」</color>  |<color=#FF6666> <size=40></size> 「\uf70c \uf0e7」</color></size>
+Abmontierte Schulterstütze~<size=50><color=#55FF55> <size=55>+</size> 「\uf70c \uf13d \uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf05b」</color></size>
+EinzelschussSystem~<size=50><color=#55FF55> <size=55>+</size> 「\uf13d \uf0e7」</color>  |<color=#FF6666> <size=40></size> 「\uf54c」</color></size>
+DoppelschussSystem~<size=50><color=#55FF55> <size=55>+</size> 「\uf54c」</color>  |<color=#FF6666> <size=40></size> 「\uf13d \uf0e7」</color></size>
