@@ -1,8 +1,12 @@
 # 0.1.0.0
+### Commit 0.1.0.0-6
+- CHANGELOG.md gefixt.
+- AttachmentNames.txt teilweise übersetzt.
+
 ### Commit 0.1.0.0-5
 - CHANGELOG.md für Commit 0.1.0.0-4 ausgefüllt.
 - CHANGELOG.md Typos gefixt.
-- AttachmentNames.txt übersetzt.
+- AttachmentNames.txt teilweise übersetzt.
 
 ### Commit 0.1.0.0-4
 - AttachmentEditors.txt vollständig übersetzt.
