@@ -1,0 +1,24 @@
+ADS-Zoom
+-
+Schaden
+Panzerbrechung
+Feuerrate
+Rückstoß
+Rückstoß beim Zielen
+Schussgenauigkeit
+Hüftfeuergenauigkeit
+Zielgenauigkeit
+Ziehzeit
+Schusslautstärke
+Magazinkapazität
+Ziehzeit
+Nachladedauer
+-
+Zielgeschwindigkeit
+Streuung
+Präzision
+Projektilanzahl
+Nachladegeschwindigkeit
+-
+Sprintgenauigkeit
+Spannabzugsgeschwindigkeit

@@ -1,4 +1,9 @@
 # 0.1.0.0
+### Commit 0.1.0.0-8
+- Ein Automatisisierungsscript für AttachmentNames.txt in Planung.
+- AttachmentParameters.txt übersetzt.
+- InventoryGUI.txt übersetzt.
+
 ### Commit 0.1.0.0-7
 - AttachmentNames.txt vollständig, aber ungeprüft, übersetzt.
 

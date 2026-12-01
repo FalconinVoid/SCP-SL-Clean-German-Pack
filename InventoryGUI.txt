@@ -1,0 +1,30 @@
+[loaded]/[capacity]</color> [type]
+Schaden
+Feuerrate
+Hüftfeuergenauigkeit
+Zielgenauigkeit
+Gewicht
+Länge
+WEGWERFEN:
+Helmschutz
+Westenschutz
+Ausdauerverbrauch
+Geschwindigkeit
+Gegenstandstaschen:
+Munitionstaschen:
+Bis zu [amount]
+Panzerbrechung
+Sprintgenauigkeit
+Drücke [key] zum <color=#FF00FF>schnattern</color>.
+<color=#00bfff>\uf5df「</color>[percent]<color=#00bfff>」</color>
+<color=#00bfff>\uf240「</color>[rem]<color=#00bfff>」</color>
+Halte [primary] fürs <color=#00bfff>Schnellfeuern</color> gedrückt.
+Halte [secondary] gedrückt, um das <color=red>Starkfeuer</color> aufzuladen.
+Drücke [key] um den <color=#00bfff>Feuermodus</color> zu wechseln.
+Drücke [key] um <color=#00bfff>zu schlagen</color>.
+Halte [key] gedrückt, um den <color=red>Dash aufzuladen</color>.
+<color=red>Feuerbereit.</color>\nDrücke [primary] zum feuern.
+Die Waffe ist <color=#a44aff>beschädigt</color>.
+<color=red>SCP-127</color> wird stärker, wenn es dich gern hat.
+Drücke $arrow keys$ oder $[up], [left], [down], und [right]$ um die <color=green>Schlange</color> zu steuern.
+Renngeschwindigkeit
