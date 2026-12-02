@@ -1,4 +1,7 @@
 # 0.1.0.0
+### Commit 0.1.0.0-9
+- AudioSettings.txt undekoriert übersetzt.
+
 ### Commit 0.1.0.0-8
 - Ein Automatisisierungsscript für AttachmentNames.txt in Planung.
 - AttachmentParameters.txt übersetzt.
