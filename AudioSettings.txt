@@ -1,21 +1,21 @@
-Lautstärke
-Master
-Voicechat
-Soundeffekte
+「\uf028」- Lautstärke
+「\uf028」- Master
+「\uf130」- Voicechat
+「\uf001」- Soundeffekte
 Mikrofonaufnahme
 Mikrofon
 Datenschutz
 Anpassen
-Hauptmenü
+「\uf0c9」- Hauptmenü
 Musiklautstärke
 Interfacelautstärke
 Song
 Geräuschunterdrückung
 Reduziert unnötige Hintergrundgeräusche deines Mikrofons.
-Sprechende SCPs
+「\uf086」- Sprechende SCPs
 SCP-127 Lautstärke
 SCP-3114 Lautstärke
-Audiofilter
+「\uf83e」- Audiofilter
 Voicechathall
 Steuert die Intensität der Dämpfung und des Hall des Proximity-Voicechat.
 Standard
@@ -26,4 +26,4 @@ Spielt P.A.-Durchsagen durch die Lautsprecher in der Nähe anstatt Global.
 Verfolgungsmusik
 Soundeffekte stummschalten
 Soundeffekte beim Zuschauen
-Radio
+「\uf2ce」- Radio

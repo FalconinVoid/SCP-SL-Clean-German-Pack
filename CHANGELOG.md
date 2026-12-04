@@ -1,4 +1,9 @@
 # 0.1.0.0
+### Commit ß.1.0.0-10
+- AudioSettings.txt dekoriert.
+- ActionCategory.txt angepasst.
+- AttachmentNames_PreParse.txt hinzugefügt.
+
 ### Commit 0.1.0.0-9
 - AudioSettings.txt undekoriert übersetzt.
 

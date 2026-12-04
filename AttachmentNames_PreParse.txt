@@ -1,0 +1,21 @@
+Blank;COM-15/MTF-E11-SR/CROSSVEC/FSP-9/LOGICER/COM-18/AK/FR-MG-0;Griff
+Blank;MTF-E11-SR/FSP-9/SHOTGUN;Zusatz
+Kimme & Korn;MTF-E11-SR/CROSSVEC/FSP-9/LOGICER/COM-18/.44 REVOLVER/AK/SHOTGUN/FR-MG-0;Zielvorrichtung;ADS-Zoom 1.3, ADS-Zoom 1.25, ADS-Zoom 1.25, ADS-Zoom 1.25, ADS-Zoom 1.22, ADS-Zoom 1.2, ADS-Zoom 1.3, ADS-Zoom 1.2, ADS-Zoom 1.25, ADS-Zoom 1.3
+Reflexvisier;MTF-E11-SR/CROSSVEC/FSP-9/COM-18/.44 REVOLVER/FR-MG-0;Zielvorrichtung;Gewicht 13, Ziehzeit 0.04, ADS-Zoom 1.05, Gewicht 17, Gewicht 18, Gewicht 27, Gewicht 19, Gewicht 3, Ziehzeit 0.06
+Holo-Visier;MTF-E11-SR/CROSSVEC/FSP-9/LOGICER;Zielvorrichtung;Gewicht 13, Ziehzeit 0.04, ADS-Zoom 1.05, Gewicht 17, Gewicht 18, Gewicht 2, Gewicht 3, Ziehzeit 0.06
+Nachtsichtvisier;MTF-E11-SR/CROSSVEC/LOGICER/FR-MG-0;Zielvorrichtung;Ziehzeit 0.08, Zielgeschwindigkeit -25, Gewicht 35, ADS-Zoom 2, Nachtsicht, Ziehzeit 0.06, Zielgeschwindigkeit -10, Gewicht 47, Zielgeschwindigkeit -25, Gewicht 12, Ziehzeit 0.13, Zielgeschwindigkeit -20, Gewicht 11
+Kimme, Korn & Munitionszähler;LOGICER/AK;Zielgeschwindigkeit -20, Gewicht 4, Gewicht 10, ADS-Zoom 1.1, Munitionszähler
+Zielfernrohr;MTF-E11-SR/.44 REVOLVER/AK/FR-MG-0;Zielvorrichtung;Ziehzeit 0.08, Zielgeschwindigkeit -30, Gewicht 48, ADS-Zoom 3.5, Rückstoß beim Zielen -5, Zielgenauigkeit 33, Ziehzeit 0.06, Gewicht 43, Gewicht 38, Zielgenauigkeit 43, Zielgeschwindigkeit -20, Gewicht 6
+Standart Schulterstütze;MTF-E11-SR/AK/FR-MG-0;Schulterstütze;
+Ausgeklappte Schulterstütze;CROSSVEC/FSP-9/.44 REVOLVER;Schulterstütze;Ziehzeit 1.13, Länge 51, Rückstoß beim Zielen -30, Ziehzeit 0.06, Länge 61, Gewicht 43, Rückstoß beim Zielen -30, Zielgenauigkeit 100
+Eingeklappte Schulterstütze;CROSSVEC/FSP-9;Schulterstütze;Rückstoß beim Zielen 60, Zielgenauigkeit -38, Hüftfeuergenauigkeit 25, Ziehzeit -0.85, Länge -33, Zielgenauigkeit -44
+Leichte Schulterstütze;MTF-E11-SR;Schulterstütze;Rückstoß beim Zielen 20, Hüftfeuergenauigkeit 18, Ziehzeit -0.12, Länge -1, Gewicht -13
+Schwere Schulterstütze;AK/FR-MG-0;Schulterstütze;Hüftfeuergenauigkeit -9, Länge 8, Gewicht 18, Rückstoß beim Zielen -25, Zielgenauigkeit 82, Länge 1, Gewicht 2, Rückstoß beim Zielen -16
+Rückstoßdämpfende Schulterstütze;MTF-E11-SR;Schulterstütze;Ziehzeit 0.08, Gewicht 22, Rückstoß beim Zielen -30, Länge -1
+Frontgriff;MTF-E11-SR/CROSSVEC/FSP-9/LOGICER/AK/FR-MG-0;Griff;Zielgeschwindigkeit -15, Gewicht 8, Rückstoß -15, Ziehzeit 0.03, Zielgeschwindigkeit -10, Gewicht -9, Rückstoß -25; Ziehzeit 1.13, Rückstoß -30, Ziehzeit 0.1, Zielgeschwindigkeit -10, Gewicht 2, Rückstoß -20, Zielgeschwindigkeit -15, Gewicht 6, Rückstoß -15, Zielgeschwindigkeit -10, Rückstoß -10
+Laserzusatz;MTF-E11-SR/CROSSVEC/LOGICER/COM-18/AK/FR-MG-0;Griff;Laser ist für Alle sichtbar, Gewicht 11, Hüftfeuergenauigkeit 67, Gewicht 8, Gewicht 2, Hüftfeuergenauigkeit 100, Ziehzeit 0.01, Gewicht 27, Hüftfeuergenauigkeit 233, Gewicht 9, Hüftfeuergenauigkeit 150
+Laserzusatz:FSP-9/SHOTGUN;Zusatz;Ziehzeit 0.14,Laser ist für Alle sichtbar, Gewicht 12, Hüftfeuergenauigkeit 100, Gewicht 5, Gewicht 13, Ziehzeit 0.03, Gewicht 8
+Taschenlampenaufsatz;COM-15/CROSSVEC/LOGICER/AK/FR-MG-0;Griff;Ziehzeit 0.02, Gewicht 31, Licht, Ziehzeit 0.03, Gewicht 11, Gewicht 3, Ziehzeit 0.13
+Taschenlampenaufsatz;MTF-E11-SR/FSP-9;Zusatz;Ziehzeit 0.08, Gewicht 16, Licht, Ziehzeit 0.14
+Taschenlampenaufsatz;.44 REVOLVER;Schulterstütze;Gewicht 24, Licht
+Munitionszähler;
