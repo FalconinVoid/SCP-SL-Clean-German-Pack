@@ -1,4 +1,10 @@
 # 0.1.0.0
+### Commit 0.1.0.0-12
+- .gitignore hinzugefügt
+- AttachmentNames_PreParse.txt fertiggestellt. (Parser bald fertig.)
+- Categories.txt hinzugefügt.
+- Class_Descriptions.txt unvollständig hinzugefügt.
+
 ### Commit 0.1.0.0-11
 - Typo und Kleinigkeiten in CHANGELOG.md gefixt.
 - Attachmentnames_PreParse erweitert. Hinweis: Update für Parser steht an.
