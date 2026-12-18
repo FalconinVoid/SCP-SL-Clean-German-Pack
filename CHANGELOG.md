@@ -1,4 +1,7 @@
 # 0.1.0.0
+### Commit 0.1.0.0-13
+- Class_Descriptions.txt weiter bearbeitet.
+
 ### Commit 0.1.0.0-12
 - .gitignore hinzugefügt
 - AttachmentNames_PreParse.txt fertiggestellt. (Parser bald fertig.)
