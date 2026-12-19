@@ -1,4 +1,7 @@
 # 0.1.0.0
+### Commit 0.1.0.0-14
+- Class_Descriptions.txt fertiggestellt.
+
 ### Commit 0.1.0.0-13
 - Class_Descriptions.txt weiter bearbeitet.
 
